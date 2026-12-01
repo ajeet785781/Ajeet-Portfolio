@@ -10,8 +10,6 @@ A modern, premium, highly responsive personal portfolio web application built wi
 - **Interactive Hero Visual**: Custom HTML5 Canvas simulation rendering dynamic neural synaptic weights, electromagnetic RF signal wave propagation, and PCB circuit traces reacting to cursor interaction.
 - **Interactive Beam Steering Simulation**: Real-time phased array radiation pattern calculator ($AF(\theta) = \sum e^{j (n k d \cos\theta + \beta_n)}$) with dynamic steering angle controls, target presets, and neural phase shift telemetry.
 - **Strict Information Accuracy**:
-  - **No CGPA** displayed (intentionally excluded per instructions).
-  - Exact academic records: **Class 12: 87.1%**, **Class 10: 83.2%**.
   - Research Publication Goal: **MAPCON, IIM Nagpur** (accurately represented as an in-progress research initiative).
   - Verified achievements: **VNIT Hackathon**, **AI Ideathon**, **IEEE / College Research Internship Selection**, **Smart India Hackathon (SIH) 2nd Round Selection**.
   - Verified contact information:
