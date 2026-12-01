@@ -1,6 +1,6 @@
 # Ajeet Upadhyay — Engineering & AI Research Portfolio
 
-A modern, premium, highly responsive personal portfolio web application built with the **MERN** stack (MongoDB, Express.js, React, Node.js) for **Ajeet Upadhyay**, a 2nd-year B.Tech Electronics & Communication Engineering student at Ramdeobaba College of Engineering and Management, Nagpur.
+A modern, premium, highly responsive personal portfolio web application built with the **MERN** stack (MongoDB, Express.js, React, Node.js) for **Ajeet Upadhyay**,.
 
 ---
 
